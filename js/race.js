@@ -78,6 +78,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   // (honours.html) rather than the sheet, since that history isn't part
   // of this season's data. Keep this list in sync with that page.
   const PREVIOUS_RACE_WINNERS = [
+    "Mangalus, Gerome",   // 2026
     "Farrell, Patrick",   // 2025
     "Daly, Mícheál",      // 2024
     "Skehill, Alan",      // 2023
